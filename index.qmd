@@ -1,0 +1,35 @@
+---
+title: "Physics Ghosts"
+subtitle: "Strange and beautiful ideas in physics"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Physics Ghosts
+### Strange and beautiful ideas in physics
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Physics Ghosts](https://physicsghosts.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A publication uncovering the strange, surprising, and beautiful ideas that shape our understanding of the universe, from everyday phenomena to the mysteries at the frontiers of physics.
+
+## What you will find
+
+- Everyday phenomena
+- Frontier physics
+- Thought experiments
+- Physical intuition
+- Mysteries of the universe

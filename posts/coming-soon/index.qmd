@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Strange and beautiful ideas in physics"
+description: "A publication uncovering the strange, surprising, and beautiful ideas that shape our understanding of the universe, from everyday phenomena to the mysteries at the frontiers of physics."
+author: "Igor Kan"
+date: "2025-08-08"
+categories: ["Physics Ghosts"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Physics Ghosts** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://physicsghosts.substack.com).
+:::
+
+## About Physics Ghosts
+
+A publication uncovering the strange, surprising, and beautiful ideas that shape our understanding of the universe, from everyday phenomena to the mysteries at the frontiers of physics.
+
+## Planned themes
+
+- Everyday phenomena
+- Frontier physics
+- Thought experiments
+- Physical intuition
+- Mysteries of the universe
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-08
